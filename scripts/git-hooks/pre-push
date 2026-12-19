@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# It's a Lifestyle: runs the fast checks before every push. Skip once with: git push --no-verify
+# © 2026 Cyber Affinity LLC. All rights reserved.
+exec "$(git rev-parse --show-toplevel)/scripts/check.sh"
